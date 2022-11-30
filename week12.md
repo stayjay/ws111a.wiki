@@ -79,3 +79,5 @@ IoT 也擴展到專業、企業和政府環境。智慧空調裝置可保持建�
 
 [https://zh.wikipedia.org/zh-tw/ER%E6%A8%A1%E5%9E%8B](https://zh.wikipedia.org/zh-tw/ER%E6%A8%A1%E5%9E%8B)
 
+[https://www.tableau.com/zh-tw/learn/articles/big-data-hadoop-explained](https://www.tableau.com/zh-tw/learn/articles/big-data-hadoop-explained)
+
